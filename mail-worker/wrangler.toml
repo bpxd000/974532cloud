@@ -11,9 +11,9 @@ enabled = true
 #database_name = ""		# D1 database name
 #database_id = ""		# D1 database id
 
-#[[kv_namespaces]]
-#binding = "kv"			# KV binding name; do not change
-#id = ""					# KV namespace id
+[[kv_namespaces]]
+binding = "kv"
+id = "3e9d46aa4cdc456d9479f620769fc8ff"
 
 #[[r2_buckets]]
 #binding = "r2"			# R2 binding name; do not change
@@ -50,8 +50,8 @@ new_sqlite_classes = ["MailHub"]
 #ai_model = ""			# AI model; defaults to @cf/meta/llama-3.1-8b-instruct-fast
 #analysis_cache = false			# Enable analytics cache
 #orm_log = false			# SQL logging
-#domain = []				# Mail domains; multiple allowed, e.g. ["example1.com","example2.com"]
-#admin = ""					# Admin email, e.g. admin@example.com
+domain = ["974532.xyz"]
+admin = "admin@974532.xyz"
 #password = ""				# Admin password; used on init if the admin user does not exist
 #jwt_secret = ""			# JWT secret; any random string
 
